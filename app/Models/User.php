@@ -29,4 +29,19 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    protected $fillable = [
+        'login',
+        'password',
+        'full_name', '
+        phone',
+        'email',
+        'role'
+    ];
+
+    public function applications() {
+        return $this->hasMany(Application::class);
+    }
+    public function reviews(){
+        return $this->hasMany(Review::class);
+    }
 }

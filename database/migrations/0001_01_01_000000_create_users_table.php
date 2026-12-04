@@ -13,10 +13,10 @@ return new class extends Migration
     {
         Schema::create('users', function (Blueprint $table) {
             $table->id();
-            $table->string('login')->unique(); // Уникальный логин
+            $table->string('login')->unique();      // ← ОБЯЗАТЕЛЬНО login, не name!
             $table->string('password');
-            $table->string('full_name'); // ФИО
-            $table->string('phone'); // Телефон
+            $table->string('full_name');
+            $table->string('phone');
             $table->string('email')->unique();
             $table->enum('role', ['user', 'admin'])->default('user');
             $table->rememberToken();
