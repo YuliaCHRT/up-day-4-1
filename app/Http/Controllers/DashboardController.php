@@ -10,6 +10,6 @@ class DashboardController extends Controller
     {
         $applications = auth()->user()->applications()->with('course')->get();
         $reviews      = auth()->user()->reviews()->latest()->get();
-        return view('dashboard.index', compact('applications', 'reviews'));
+        return view('dashboard', compact('applications', 'reviews'));
     }
 }

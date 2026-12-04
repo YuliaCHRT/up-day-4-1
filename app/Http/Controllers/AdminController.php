@@ -9,7 +9,7 @@ class AdminController extends Controller
     public function index()
     {
         $applications = \App\Models\Application::with(['user', 'course'])->latest()->get();
-        return view('admin.index', compact('applications'));
+        return view('admin', compact('applications'));
     }
 
     public function updateStatus(Request $request, $id)

@@ -1,0 +1,54 @@
+:root {
+    --bs-primary: #007bff;       /* Базовый синий */
+    --bs-secondary: #0d47a1;     /* Темно-синий (акцент) */
+    --bg-body: #ced4da;          /* Серый (фон) */
+    --bs-light: #dee2e6;         /* Светло-серый (контекст) */
+    --bs-white: #ffffff;         /* Белоснежный */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-body);
+    color: #212529; /* Стандартный темный цвет Bootstrap для читаемости */
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: 700; /* Bold */
+    color: var(--bs-secondary);
+}
+
+h2, h3 {
+    font-size: 24px;
+    font-weight: 500; /* Medium */
+    color: var(--bs-secondary);
+}
+h3 {
+    font-size: 18px;
+}
+
+p, label, input, select, button, td, th, textarea, .form-control {
+    font-size: 16px; /* Основной текст */
+}
+
+.small, small, .text-muted {
+    font-size: 12px; /* Вспомогательный текст */
+    font-weight: 300; /* Light */
+}
+
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+.btn-primary:hover {
+    background-color: var(--bs-secondary);
+    border-color: var(--bs-secondary);
+}
+
+.bg-primary {
+    background-color: var(--bs-secondary) !important; /* Навбар темно-синий */
+}
+
+.text-primary {
+    color: var(--bs-primary) !important;
+}

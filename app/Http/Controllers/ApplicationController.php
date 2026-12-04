@@ -9,7 +9,7 @@ class ApplicationController extends Controller
     public function create()
     {
         $courses = Course::all();
-        return view('applications.create', compact('courses'));
+        return view('AppCreate', compact('courses'));
     }
 
     public function store(Request $request)

@@ -6,18 +6,15 @@ use Illuminate\Database\Eloquent\Model;
 
 class Application extends Model
 {
-    protected $fillable = [
-        'user_id',
-        'course_id',
-        'start_date',
-        'payment_method',
-        'status'
-    ];
+    protected $fillable = ['user_id', 'course_id', 'start_date', 'payment_method', 'status'];
 
-    public function user(){
+    public function user()
+    {
         return $this->belongsTo(User::class);
     }
-    public function course(){
+
+    public function course()
+    {
         return $this->belongsTo(Course::class);
     }
 }
