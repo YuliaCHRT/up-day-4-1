@@ -1,4 +1,3 @@
-<?php
 @extends('welcome')
 @section('title', 'Оформление заявки')
 
